@@ -8,18 +8,23 @@
     android:background="@drawable/image"
     tools:context=".MainActivity" >
 
-    <ImageView
-        android:id="@+id/imageView5"
+    <androidx.cardview.widget.CardView
         android:layout_width="172dp"
         android:layout_height="162dp"
         android:layout_marginStart="119dp"
-        android:layout_marginTop="284dp"
+        android:layout_marginTop="8dp"
         android:layout_marginEnd="120dp"
-        android:layout_marginBottom="285dp"
-        android:scaleType="fitXY"
+        app:cardCornerRadius="100dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:srcCompat="@drawable/haha" />
+        app:layout_constraintVertical_bias="0.499">
+
+        <ImageView
+            android:id="@+id/imageView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:srcCompat="@drawable/haha" />
+    </androidx.cardview.widget.CardView>
 </androidx.constraintlayout.widget.ConstraintLayout>
